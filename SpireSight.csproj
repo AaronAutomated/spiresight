@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <AssemblyName>SpireSight</AssemblyName>
+    <RootNamespace>SpireSight</RootNamespace>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <DebugType>embedded</DebugType>
+    <!-- Reference assemblies version: keep close to the installed game build. -->
+    <Sts2RefsVersion>0.111.0-beta</Sts2RefsVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Compile-time only: the game supplies the real assemblies at runtime. -->
+    <PackageReference Include="FuYnAloft.Sts2.References" Version="$(Sts2RefsVersion)" ExcludeAssets="runtime" PrivateAssets="all" />
+    <PackageReference Include="GodotSharp" Version="4.5.1" ExcludeAssets="runtime" PrivateAssets="all" />
+  </ItemGroup>
+</Project>

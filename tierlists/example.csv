@@ -1,0 +1,7 @@
+# source: Example
+# One row per card or relic. First column is the game id OR the English name
+# (case, spaces and punctuation are ignored). tier is free text (S/A/B/C/D/F
+# get colours). pick and win are optional percentages. note is optional.
+# Delete this file once you add real lists; every *.csv in this folder is loaded.
+id,tier,pick,win,note
+# Bash,B,,,starter

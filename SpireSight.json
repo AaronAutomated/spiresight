@@ -1,0 +1,10 @@
+{
+  "id": "SpireSight",
+  "name": "SpireSight",
+  "author": "Onyx Automation",
+  "description": "Overlay: tier ratings on card rewards and shops, incoming damage total, gold left after purchase.",
+  "version": "0.1.0",
+  "has_pck": false,
+  "has_dll": true,
+  "affects_gameplay": false
+}
