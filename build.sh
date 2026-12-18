@@ -8,6 +8,6 @@ docker run --rm -v "$PWD":/src -w /src -e HOME=/tmp/home \
   dotnet build -c Release --nologo -v q
 rm -rf dist && mkdir -p dist/SpireSight/tierlists
 cp bin/Release/net9.0/SpireSight.dll SpireSight.json dist/SpireSight/
-cp spiresight.conf dist/SpireSight/
+cp spiresight.conf LICENSE README.md dist/SpireSight/
 cp tierlists/* dist/SpireSight/tierlists/
 echo "Built dist/SpireSight"
